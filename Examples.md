@@ -2,21 +2,6 @@
 ```
 print "Hello World";
 ```
-## Greet the user after typing in the name:
-```
-print "Please type in your name:";
-var name = read();
-print "Hello " + name;
-```
-## Print the current time:
-```
-for (var i = 0; i < 60; i++) 
-{
-	print clock();
-	wait(1);
-	clear();
-}
-```
 ## Create a counter:
 ```
 fun makeCounter() 
