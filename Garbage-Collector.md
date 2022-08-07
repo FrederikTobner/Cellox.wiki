@@ -1,0 +1,1 @@
+The garbage collector is a precise GC that uses the mark-and-sweep algorithm.<br/>
