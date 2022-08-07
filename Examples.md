@@ -41,19 +41,6 @@ for (var j = 0; j < 10; j++)
 	print fibo();
 }
 ```
-## Count down from 10 to zero
-```
-fun Countdown(x)
-{
-	if(x >= 0)
-	{
-		print x;
-		wait(1);
-		Countdown(x--);
-	}
-}
-Countdown(10);
-```
 ## Class representing a Rectangle:
 ```
 class Rectangle
