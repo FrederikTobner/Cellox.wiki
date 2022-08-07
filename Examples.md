@@ -36,7 +36,7 @@ fun fibonacci()
 }
 
 var fibo = fibonacci();
-for (var j = 0; j < 10; j++) 
+for (var j = 0; j < 10; j = j + 1) 
 {
 	print fibo();
 }
