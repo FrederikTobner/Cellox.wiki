@@ -1,6 +1,30 @@
+# I/O
+###  readLine<br/>
+Reads the next line of characters from the standard input stream<br/>
+``
+var input = readLine();
+``
 # Miscellaneous
 ###  random <br/>
-Returns a random number
+Returns a random number<br/>
+``
+var number = random();
+``
+# System Info
+###  getUserName <br/>
+Returns the userName of the user that is executing the cellox program<br/>
+``
+var input = getUserName();
+``
 # Time
 ###  clock <br/>
-Returns the amount of seconds that have passed since the program execution has started.
+Returns the amount of seconds that have passed since the program execution has started<br/>
+``
+var expiredTime = clock();
+``
+# Threads
+### wait
+Suspends the current thread for the specified number of seconds<br/>
+``
+wait(5);
+``
