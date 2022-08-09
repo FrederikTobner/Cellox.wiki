@@ -35,6 +35,7 @@ The virtual machine that is used to execute all cellox programs is stackbased
 * **SET_LOCAL** - Sets the value of a local variable
 * **SET_GLOBAL** - Sets the value of a global variable
 * **SET_PROPERTY** - Sets the value of a lproperty
-* **SUBTRACT** - Sets an Upvalue that is captured by the current closure
-* **SUPER_INVOKE** - Pops the two most upper values from the stack, subtracts the second value from the first value and pushes the result onto the stack
+* **SET_UPVALUE** - Sets an upvalue that is captured by the current closure
+* **SUBTRACT** - Pops the two most upper values from the stack, subtracts the second value from the first value and pushes the result onto the stack
+* **SUPER_INVOKE** - Invokes a method of the parent class
 * **TRUE** - Pushes the boolean value true on the stack
