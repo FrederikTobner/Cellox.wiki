@@ -5,6 +5,11 @@ Reads the next line of characters from the standard input stream<br/>
 var input = readLine();
 ```
 # Miscellaneous
+###  exit <br/>
+Terminates the process immidiatly and returns the specified exit code<br/>
+```
+exit(64);
+```
 ###  random <br/>
 Returns a random number<br/>
 ```
