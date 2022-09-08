@@ -38,6 +38,31 @@
 
 </table>
 
+# Logical operators
+<table>
+<thead>
+<tr>
+<th>Operator</th>
+<th>Description</th>
+</tr>
+</thead>
+<tr>
+<td>
+and<br/>
+&&</td>
+<td>returns true if both values are truthy</td>
+</tr>
+
+<tr>
+<td>
+or <br/>
+||
+</td>
+<td>returns true if at least one of the values is truthy</td>
+</tr>
+
+</table>
+
 # Special assignment operators
 
 <table>
