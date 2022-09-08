@@ -1,5 +1,12 @@
 Lox features the following escape sequences: <br/>
 <table>
+<thead>
+<tr>
+<th>Escape sequence</th>
+<th>Character represented</th>
+</tr>
+</thead>
+
 <tr>
 <td>\a</td>
 <td>alarm bell</td>
