@@ -1,17 +1,98 @@
 The operands of the cellox
-# Unary operators
-* ! \- Converts avalue from a truthy value to a falsy value and vice versa
-* \- \- used to negate a numerical value 
 # Binary operators
-* \+ \- adds two numbers or concatinates two strings
-* \- \- subtracts the second number from the first
-* \* \- multiplys two numbers
-* / \- divides the first number with the second number
-* % \- gets the remainder of the division of the first number with the second number
-* \*\* \- raises the first with the second number
-* += \- adds the second number two the first number and stores the result in the first number
-* -= \- subtracts the second number from the first and stores the result in the first number
-* *= \- multiplys two numbers and stores the result in the first number
-* /= \- divides the first number with the second number and stores the result in the first number
-* %= \- gets the remainder of the division of the first number with the second number and stores the result in the first numbe
-* **= \- raises the first with the second numberand stores the result in the first number
+<table>
+<thead>
+<tr>
+<th>Operator</th>
+<th>Description</th>
+</tr>
+</thead>
+<tr>
+<td>+</td>
+<td>adds two numbers or concatinates two strings</td>
+</tr>
+
+<tr>
+<td>-</td>
+<td>subtracts the second number from the first</td>
+</tr>
+
+<tr>
+<td>*</td>
+<td>multiplys two numbers</td>
+</tr>
+
+<tr>
+<td>/</td>
+<td>divides the first number with the second number</td>
+</tr>
+
+<tr>
+<td>%</td>
+<td>gets the remainder of the division of the first number with the second number</td>
+</tr>
+
+<tr>
+<td>**</td>
+<td>raises the first with the second number</td>
+</tr>
+
+</table>
+
+# Special assignment operators
+
+<table>
+<thead>
+<tr>
+<th>Operator</th>
+<th>Description</th>
+</tr>
+</thead>
+<tr>
+<td>+=</td>
+<td>adds the second number two the first number and stores the result in the first number</td>
+</tr>
+
+<tr>
+<td>-=</td>
+<td>subtracts the second number from the first and stores the result in the first number</td>
+</tr>
+
+<tr>
+<td>*=</td>
+<td>multiplys two numbers and stores the result in the first number</td>
+</tr>
+
+<tr>
+<td>/=</td>
+<td>divides the first number with the second number and stores the result in the first number</td>
+</tr>
+
+<tr>
+<td>%=</td>
+<td>gets the remainder of the division of the first number with the second number and stores the result in the first number</td>
+</tr>
+
+<tr>
+<td>**=</td>
+<td>raises the first with the second numberand stores the result in the first number</td>
+
+</tr>
+</table>
+# Unary operators
+<table>
+<thead>
+<tr>
+<th>Operator</th>
+<th>Description</th>
+</tr>
+</thead>
+<tr>
+<td>!</td>
+<td>Converts avalue from a truthy value to a falsy value and vice versa</td>
+
+<td>*</td>
+<td>Negates a numerical value </td>
+
+</tr>
+</table>
