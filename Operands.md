@@ -1,4 +1,3 @@
-The operands of the cellox
 # Binary operators
 <table>
 <thead>
