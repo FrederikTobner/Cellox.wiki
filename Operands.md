@@ -76,9 +76,9 @@ The operands of the cellox
 <tr>
 <td>**=</td>
 <td>raises the first with the second numberand stores the result in the first number</td>
-
 </tr>
 </table>
+
 # Unary operators
 <table>
 <thead>
@@ -90,9 +90,10 @@ The operands of the cellox
 <tr>
 <td>!</td>
 <td>Converts avalue from a truthy value to a falsy value and vice versa</td>
+</tr>
 
+<tr>
 <td>*</td>
 <td>Negates a numerical value </td>
-
 </tr>
 </table>
