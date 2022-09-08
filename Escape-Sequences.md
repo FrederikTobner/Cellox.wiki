@@ -61,4 +61,15 @@ Lox features the following escape sequences: <br/>
 <td>\?</td>
 <td>question mark</td>
 </tr>
+
+<tr>
+<td>\nnn</td>
+<td>escape sequence defiened by a numeric value (nnn) given in octal format</td>
+</tr>
+
+<tr>
+<td>\xhh</td>
+<td>escape sequence defiened by a numeric value (hh) given in hexadecimal format</td>
+</tr>
+
 <table>
