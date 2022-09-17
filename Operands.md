@@ -36,6 +36,11 @@
 <td>raises the first with the second number</td>
 </tr>
 
+<tr>
+<td>[ ]</td>
+<td>Index operator, gets the character at the specified position in a string</td>
+</tr>
+
 </table>
 
 # Logical operators
@@ -117,7 +122,8 @@ or <br/>
 </tr>
 
 <tr>
-<td>*</td>
+<td>-</td>
 <td>Negates a numerical value </td>
 </tr>
+
 </table>
