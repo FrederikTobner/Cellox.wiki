@@ -9,7 +9,7 @@ fun makeCounter()
   	var i = 0;
   	fun count() 
 	{
-    		return i = i + 1;
+    		return i += 1;
   	}
   	return count;
 }
