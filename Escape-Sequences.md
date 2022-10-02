@@ -19,7 +19,7 @@ Lox features the following escape sequences: <br/>
 
 <tr>
 <td>\f</td>
-<td>formfeed page break<//td>
+<td>formfeed page break</td>
 </tr>
 
 <tr>
