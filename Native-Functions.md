@@ -15,6 +15,11 @@ Returns a random number<br/>
 ```
 var number = random();
 ```
+### strlen <br/>
+Returns the length of a string
+```
+var length = strlen("Cellox");
+```
 # System Info
 ###  getUserName <br/>
 Returns the userName of the user that is executing the cellox program<br/>
