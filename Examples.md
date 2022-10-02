@@ -36,7 +36,7 @@ fun fibonacci()
 }
 
 var fibo = fibonacci();
-for (var j = 0; j < 10; j = j + 1) 
+for (var j = 0; j < 10; j += 1) 
 {
 	print fibo();
 }
@@ -181,7 +181,7 @@ class BinarySearchTree
 }
 
 var bst = BinarySearchTree();
-for(var i = 0;i < 10;i = i + 1)
+for(var i = 0; i < 10 ;i += 1)
 {
     bst.add(random() % 100);
 }
