@@ -2,21 +2,10 @@
 ```
 print "Hello World";
 ```
-## Create a counter:
+## Greets the user
 ```
-fun makeCounter() 
-{
-  	var i = 0;
-  	fun count() 
-	{
-    		return i += 1;
-  	}
-  	return count;
-}
-
-var counter = makeCounter();
-print counter(); // "1".
-print counter(); // "2"
+var name = readLine();
+print "Hello " + name;
 ```
 ## Print the first 10 Fibonacci Numbers:
 ```
@@ -41,7 +30,7 @@ for (var j = 0; j < 10; j += 1)
 	print fibo();
 }
 ```
-## Class representing a Rectangle:
+## Simple class representing a rectangle:
 ```
 class Rectangle
 {
