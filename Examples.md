@@ -7,6 +7,21 @@ print "Hello World";
 var name = readLine();
 print "Hello " + name;
 ```
+## Function that reverts a string
+```
+fun revstr(src)
+{
+    var reversed = "";
+    for(var i = 0; i < strlen(src); i += 1) 
+    {
+        reversed += src[strlen(src) - i - 1];
+    }
+    return reversed;
+}
+
+var example = "xollec";
+print revstr(example);
+```
 ## Print the first 10 Fibonacci Numbers:
 ```
 fun fibonacci()
