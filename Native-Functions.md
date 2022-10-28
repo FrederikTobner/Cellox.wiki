@@ -20,11 +20,26 @@ Returns the length of a string
 ```
 var length = strlen("Cellox");
 ```
+### system <br/>
+Envokes a system call
+```
+system("pwd");
+```
 # System Info
 ###  getUserName <br/>
 Returns the userName of the user that is executing the cellox program<br/>
 ```
 var input = getUserName();
+```
+###  on_windows<br/>
+Returns true if the interpreter is executed under windows<br/>
+```
+if(on_windows()) // doing something
+```
+###  on_linux<br/>
+Returns true if the interpreter is executed under linux<br/>
+```
+if(on_linux()) // doing something
 ```
 # Time
 ###  clock <br/>
