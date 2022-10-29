@@ -4,3 +4,4 @@ Welcome to the Cellox wiki!
 65 -> Error during the compilation process <br/>
 70 -> Error at runtime <br/>
 74 -> Error during the process of reading a cellox file <br/>
+80 -> Couldn't allocate memory
