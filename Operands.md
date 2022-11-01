@@ -41,42 +41,6 @@
 <td>Index operator, gets the character at the specified position in a string</td>
 </tr>
 
-</table>
-
-# Logical operators
-<table>
-<thead>
-<tr>
-<th>Operator</th>
-<th>Description</th>
-</tr>
-</thead>
-<tr>
-<td>
-and<br/>
-&&</td>
-<td>returns true if both values are truthy</td>
-</tr>
-
-<tr>
-<td>
-or <br/>
-||
-</td>
-<td>returns true if at least one of the values is truthy</td>
-</tr>
-
-</table>
-
-# Special assignment operators
-
-<table>
-<thead>
-<tr>
-<th>Operator</th>
-<th>Description</th>
-</tr>
-</thead>
 <tr>
 <td>+=</td>
 <td>adds the second number two the first number and stores the result in the first number</td>
@@ -106,6 +70,32 @@ or <br/>
 <td>**=</td>
 <td>raises the first with the second numberand stores the result in the first number</td>
 </tr>
+
+</table>
+
+# Logical operators
+<table>
+<thead>
+<tr>
+<th>Operator</th>
+<th>Description</th>
+</tr>
+</thead>
+<tr>
+<td>
+and<br/>
+&&</td>
+<td>returns true if both values are truthy</td>
+</tr>
+
+<tr>
+<td>
+or <br/>
+||
+</td>
+<td>returns true if at least one of the values is truthy</td>
+</tr>
+
 </table>
 
 # Unary operators
