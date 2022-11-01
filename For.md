@@ -1,4 +1,4 @@
-The for keyword is used to defines´ a code block that is executed as long as a condition is true.
+The for keyword is used to defines a code block that is executed as long as a condition is true.
 ```
 for (init; condition; increment) {
   // code block to be executed
