@@ -15,3 +15,22 @@ fun foo(number)
 ```
 
 Function declerations are statements, which gives you the ability to declare a local function inside another function.
+```
+fun fibonacci()
+{
+	var x = 0;
+	var temp = 0;
+	var b = 1;
+	fun number()
+	{
+		temp = x;
+		x = b;
+		b = temp + x;
+		return temp;
+	}
+	return number;
+}
+
+var fibo = fibonacci();
+for (var j = 0; j < 10; j += 1) print fibo();
+```
