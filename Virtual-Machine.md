@@ -1,5 +1,6 @@
 The virtual machine that is used to execute all cellox programs is stackbased
-# Instruction set
+## Instruction set
+The virtual machine of cellox currently supports 41 different bytecode instructions.
 <table>
 <thead>
 <tr>
@@ -169,14 +170,21 @@ The virtual machine that is used to execute all cellox programs is stackbased
 </tr>
 
 <tr>
+<td>SET_GLOBAL</td>
+<td>Sets the value of a global variable</td>
+</tr>
+
+<tr>
+<td>SET_INDEX_OF</td>
+<td>Copies the value of a string and alters a single character at the specified index. Pushes the result on the stack</td>
+</tr>
+
+
+<tr>
 <td>SET_LOCAL</td>
 <td>Sets the value of a local variable</td>
 </tr>
 
-<tr>
-<td>SET_GLOBAL</td>
-<td>Sets the value of a global variable</td>
-</tr>
 
 <tr>
 <td>SET_PROPERTY</td>
