@@ -70,6 +70,11 @@ The virtual machine of cellox currently supports 41 different bytecode instructi
 </tr>
 
 <tr>
+<td>GET_INDEX_OF</td>
+<td>Gets the value of a single character in a string at the specified index. Pushes the result on the stack</td>
+</tr>
+
+<tr>
 <td>GET_LOCAL</td>
 <td>Gets the value of a local variable and stores it on the stack</td>
 </tr>
