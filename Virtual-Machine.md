@@ -1,4 +1,4 @@
-The virtual machine that is used to execute all cellox programs is stackbased
+The virtual machine that is used to execute all cellox programs is stackbased and can host up to 16384 values.
 ## Instruction set
 The virtual machine of cellox currently supports 41 different bytecode instructions.
 <table>
