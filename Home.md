@@ -1,5 +1,6 @@
 Welcome to the Cellox wiki!
-# Error codes
+# Exit codes
+0 -> OK <br/>
 64 -> command line usage error<br/>
 65 -> compilation error <br/>
 70 -> Error at runtime <br/>
