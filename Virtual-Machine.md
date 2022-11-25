@@ -160,11 +160,6 @@ The virtual machine of cellox currently supports 41 different bytecode instructi
 </tr>
 
 <tr>
-<td>PRINT</td>
-<td>Pops the value from the top of the stack and writes it to the standard output</td>
-</tr>
-
-<tr>
 <td>POP</td>
 <td>Pops a value from the stack</td>
 </tr>
