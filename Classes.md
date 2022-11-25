@@ -40,7 +40,7 @@ class bar
    }
    print_foo()
    {
-        print this.x;
+        print(this.x);
    }
 }
 class foo : bar
@@ -53,7 +53,7 @@ class foo : bar
    print_bar()
    {
         super.print_foo()
-        print this.y;
+        print(this.y);
    }
 }
 ```
@@ -61,5 +61,5 @@ The fields of the parent class can be accessed by using the this keyword like th
 
 Class instances are by default serialized in a format that resembles json, when printed.
 ```
-print foo(x, y);
+print(foo(x, y));
 ```
