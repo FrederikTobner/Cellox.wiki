@@ -1,8 +1,18 @@
 # I/O
-###  readLine<br/>
+###  read_line<br/>
 Reads the next line of characters from the standard input stream<br/>
 ```
-var input = readLine();
+var input = read_line();
+```
+###  print<br/>
+Prints the value at the standard output<br/>
+```
+var input = print(5);
+```
+###  prinlnt<br/>
+Prints the value at the standard output and adds a linebreak<br/>
+```
+var input = println("Hi!");
 ```
 # Miscellaneous
 ###  exit <br/>
