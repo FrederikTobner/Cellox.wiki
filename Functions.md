@@ -14,7 +14,7 @@ fun foo(number)
 }
 ```
 
-Function declerations are statements, which gives you the ability to declare a local function inside another function.
+Function declarations are statements, which gives you the ability to declare a local function inside another function.
 ```
 fun fibonacci()
 {
