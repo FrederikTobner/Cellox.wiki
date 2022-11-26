@@ -1,4 +1,14 @@
 # I/O
+### append_to_file
+Appends the content of the second argument to the file located at the path specified with the first argument
+```
+append_to_file("D:/docs/test.txt", "Hello File!");
+```
+### read_file<br/>
+Reads the content of a file and stores it in a cellox string<br/>
+```
+var file = read_file("D:/docs/test.txt");
+```
 ###  read_line<br/>
 Reads the next line of characters from the standard input stream<br/>
 ```
@@ -7,12 +17,17 @@ var input = read_line();
 ###  print<br/>
 Prints the value at the standard output<br/>
 ```
-var input = print(5);
+print(5);
 ```
-###  prinlnt<br/>
+###  println<br/>
 Prints the value at the standard output and adds a linebreak<br/>
 ```
-var input = println("Hi!");
+println("Hi!");
+```
+### write_to_file
+Writes the content of the second argument to the file located at the path specified with the first argument
+```
+write_to_file("D:/docs/test.txt", "Hello File!");
 ```
 # Miscellaneous
 ###  exit <br/>
@@ -36,11 +51,6 @@ Envokes a system call
 system("pwd");
 ```
 # System Info
-###  getUserName <br/>
-Returns the userName of the user that is executing the cellox program<br/>
-```
-var input = getUserName();
-```
 ###  on_windows<br/>
 Returns true if the interpreter is executed under windows<br/>
 ```
@@ -50,6 +60,11 @@ if(on_windows()) // doing something
 Returns true if the interpreter is executed under linux<br/>
 ```
 if(on_linux()) // doing something
+```
+###  on_macOS<br/>
+Returns true if the interpreter is executed under macOS<br/>
+```
+if(on_macOS()) // doing something
 ```
 # Time
 ###  clock <br/>
