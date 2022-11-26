@@ -51,11 +51,6 @@ Envokes a system call
 system("pwd");
 ```
 # System Info
-###  on_windows<br/>
-Returns true if the interpreter is executed under windows<br/>
-```
-if(on_windows()) // doing something
-```
 ###  on_linux<br/>
 Returns true if the interpreter is executed under linux<br/>
 ```
@@ -65,6 +60,11 @@ if(on_linux()) // doing something
 Returns true if the interpreter is executed under macOS<br/>
 ```
 if(on_macOS()) // doing something
+```
+###  on_windows<br/>
+Returns true if the interpreter is executed under windows<br/>
+```
+if(on_windows()) // doing something
 ```
 # Time
 ###  clock <br/>
