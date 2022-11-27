@@ -131,24 +131,22 @@ class BinarySearchTree {
     }
 
     add(x) {
-        if(this.rootNode == null) {
+        if(!this.rootNode) {
             this.rootNode = Node(x, null, null);
             return;
         }
         var node = this.rootNode;
         for(;;) {
-            if(node.value == x) {
-                return;
-            }
+            if(node.value == x) return;
             if(node.value > x) {
-                if(node.left == null) {
+                if(!node.left) {
                     node.left = Node(x, null, null);
                     return;
                 }
                 node = node.left;            
             }
             else {
-                if(node.right == null) {
+                if(!node.right) {
                     node.right = Node(x, null, null);
                     return;
                 }
@@ -157,21 +155,23 @@ class BinarySearchTree {
         }
     }
 
+    // Prints the values from a specific node and all the nodes below
     printFromNode(node) {
-        if(node != null) {
+        if(node) {
             this.printFromNode(node.left);
-            print node.value;
+            println(node.value);
             this.printFromNode(node.right);
         }
     }
 
+    // Prints the values stored in a binary search tree
     printValues() {
        this.printFromNode(this.rootNode);
     }
 }
 
 var bst = BinarySearchTree();
-for(var i = 0; i < 10 ;i += 1) 
+for (var i = 0; i < 10; i += 1) 
     bst.add(random() % 100);
 bst.printValues();
 ```
