@@ -70,9 +70,8 @@ class SingleLinkedList {
 			return;
 		}
 		var current = this.head;
-		while(current.nextNode != null) {
+		while(current.nextNode != null)
 			current = current.nextNode;
-		}
 		current.nextNode = Node(value, null);
 	}
 
@@ -82,17 +81,40 @@ class SingleLinkedList {
 
 	printList() {
 		var current = this.head;
-		while(current != null) {
-			print current.value;
+		while(current != null) {	
+			println(current.value);		
+			current = current.nextNode;
+		}
+	}
+
+	remove(value)
+	{
+		var current = this.head;
+		var prevoius = null;
+		while(current != null) {	
+			if(current.value == value) {
+				if(prevoius != null)
+					prevoius.nextNode = current.nextNode;
+				else
+					this.head = current.nextNode;
+			}
+			else {
+				prevoius = current;		
+			}
 			current = current.nextNode;
 		}
 	}
 }
 
 var list = SingleLinkedList();
-list.addFirst(5);
-list.addFirst(10);
-list.addFirst(15);
+list.addLast(random());
+list.addLast(random());
+list.addLast(random());
+list.addLast(1);
+list.addLast(1);
+list.addFirst(1);
+list.printList();
+list.remove(1);
 list.printList();
 ```
 ## Binary Search Tree
