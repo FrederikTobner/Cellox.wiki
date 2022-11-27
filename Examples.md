@@ -65,12 +65,12 @@ class SingleLinkedList {
 	}
 
 	addLast(value) {
-		if(this.head == null) {
+		if(!this.head) {
 			this.head = Node(value, null);
 			return;
 		}
 		var current = this.head;
-		while(current.nextNode != null)
+		while(current.nextNode)
 			current = current.nextNode;
 		current.nextNode = Node(value, null);
 	}
@@ -81,7 +81,7 @@ class SingleLinkedList {
 
 	printList() {
 		var current = this.head;
-		while(current != null) {	
+		while(current) {	
 			println(current.value);		
 			current = current.nextNode;
 		}
