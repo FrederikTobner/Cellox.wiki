@@ -171,7 +171,8 @@ class BinarySearchTree {
 }
 
 var bst = BinarySearchTree();
-for(var i = 0; i < 10 ;i += 1) bst.add(random() % 100);
+for(var i = 0; i < 10 ;i += 1) 
+    bst.add(random() % 100);
 bst.printValues();
 ```
 ## Simple inheritance example
