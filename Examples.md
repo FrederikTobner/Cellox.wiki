@@ -87,8 +87,7 @@ class SingleLinkedList {
 		}
 	}
 
-	remove(value)
-	{
+	remove(value) {
 		var current = this.head;
 		var prevoius = null;
 		while(current != null) {	
