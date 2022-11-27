@@ -11,9 +11,8 @@ println("Hello " + name);
 ```
 fun revstr(src) {
     var reversed = "";
-    for(var i = 0; i < strlen(src); i += 1) {
+    for(var i = 0; i < strlen(src); i += 1)
         reversed += src[strlen(src) - i - 1];
-    }
     return reversed;
 }
 
@@ -36,9 +35,8 @@ fun fibonacci() {
 }
 
 var fibo = fibonacci();
-for (var j = 0; j < 10; j += 1) {
+for (var j = 0; j < 10; j += 1)
 	print fibo();
-}
 ```
 ## Simple class representing a rectangle:
 ```
