@@ -1,19 +1,17 @@
 ## Hello World:
 ```
-print "Hello World";
+println("Hello World");
 ```
 ## Greets the user
 ```
 var name = readLine();
-print "Hello " + name;
+println("Hello " + name);
 ```
 ## Function that reverts a string
 ```
-fun revstr(src)
-{
+fun revstr(src) {
     var reversed = "";
-    for(var i = 0; i < strlen(src); i += 1) 
-    {
+    for(var i = 0; i < strlen(src); i += 1) {
         reversed += src[strlen(src) - i - 1];
     }
     return reversed;
@@ -24,13 +22,11 @@ print revstr(example);
 ```
 ## Print the first 10 Fibonacci Numbers:
 ```
-fun fibonacci()
-{
+fun fibonacci() {
 	var x = 0;
 	var temp = 0;
 	var b = 1;
-	fun number()
-	{
+	fun number() {
 		temp = x;
 		x = b;
 		b = temp + x;
@@ -40,69 +36,55 @@ fun fibonacci()
 }
 
 var fibo = fibonacci();
-for (var j = 0; j < 10; j += 1) 
-{
+for (var j = 0; j < 10; j += 1) {
 	print fibo();
 }
 ```
 ## Simple class representing a rectangle:
 ```
-class Rectangle
-{
-	init(x, y)
-	{
-		this.x = x;
+class Rectangle {
+	init(x, y) {
+	        this.x = x;
 		this.y = y;
 	}
-	area()
-	{
+	area() {
 		return this.x * this.y * 0.5;
 	}
 }  
 ```
 ## Single Linked List
 ```
-class Node
-{
-	init(value, nextNode)
-	{
+class Node {
+	init(value, nextNode) {
 		this.value = value;
 		this.nextNode = nextNode;
 	}
 }
 
-class SingleLinkedList
-{
-	init()
-	{
+class SingleLinkedList {
+	init() {
 		this.head = null;
 	}
 
-	addLast(value)
-	{
-		if(this.head == null)
-		{
+	addLast(value) {
+		if(this.head == null) {
 			this.head = Node(value, null);
 			return;
 		}
 		var current = this.head;
-		while(current.nextNode != null)
-		{
+		while(current.nextNode != null) {
 			current = current.nextNode;
 		}
 		current.nextNode = Node(value, null);
 	}
 
-	addFirst(value)
-	{
+	addFirst(value) {
 		this.head = Node(value, this.head);
 	}
 
-	printList()
-	{
+	printList() {
 		var current = this.head;
-		while(current != null)
-		{
+		while(current != null) {
 			print current.value;
 			current = current.nextNode;
 		}
@@ -117,49 +99,37 @@ list.printList();
 ```
 ## Binary Search Tree
 ```
-class Node
-{
-    init(value, left, right)
-    {
+class Node {
+    init(value, left, right) {
         this.value = value;
         this.left = left;
         this.right = right;
     }
 }
-class BinarySearchTree 
-{
-    init() 
-    {
+class BinarySearchTree {
+    init() {
         this.rootNode = null;
     }
 
-    add(x) 
-    {
-        if(this.rootNode == null) 
-        {
+    add(x) {
+        if(this.rootNode == null) {
             this.rootNode = Node(x, null, null);
             return;
         }
         var node = this.rootNode;
-        for(;;) 
-        {
-            if(node.value == x) 
-            {
+        for(;;) {
+            if(node.value == x) {
                 return;
             }
-            if(node.value > x) 
-            {
-                if(node.left == null)
-                {
+            if(node.value > x) {
+                if(node.left == null) {
                     node.left = Node(x, null, null);
                     return;
                 }
                 node = node.left;            
             }
-            else 
-            {
-                if(node.right == null) 
-                {
+            else {
+                if(node.right == null) {
                     node.right = Node(x, null, null);
                     return;
                 }
@@ -168,53 +138,41 @@ class BinarySearchTree
         }
     }
 
-    printFromNode(node) 
-    {
-        if(node != null) 
-        {
+    printFromNode(node) {
+        if(node != null) {
             this.printFromNode(node.left);
             print node.value;
             this.printFromNode(node.right);
         }
     }
 
-    printValues() 
-    {
+    printValues() {
        this.printFromNode(this.rootNode);
     }
 }
 
 var bst = BinarySearchTree();
-for(var i = 0; i < 10 ;i += 1)
-{
-    bst.add(random() % 100);
-}
+for(var i = 0; i < 10 ;i += 1) bst.add(random() % 100);
 bst.printValues();
 ```
 ## Simple inheritance example
 ```
-class Person
-{
-    init(name)
-    {
+class Person {
+    init(name) {
         this.name = name;
     }
-    Greet()
-    {
+    Greet() {
         print "Hi, my name is " + this.name + ".";
     }
 }
 
-class Student : Person
-{
-    init(name, courseOfStudy, university)
-    {
+class Student : Person {
+    init(name, courseOfStudy, university) {
         super.init(name);
         this.courseOfStudy = courseOfStudy;
         this.university = university;
     }
-    Greet()
-    {
+    Greet() {
         super.Greet();
         print "I study " + this.courseOfStudy + " at the " + this.university + "."; 
     }
