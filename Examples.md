@@ -17,7 +17,7 @@ fun revstr(src) {
 }
 
 var example = "xollec";
-print revstr(example);
+print(revstr(example) + "\n");
 ```
 ## Print the first 10 Fibonacci Numbers:
 ```
@@ -36,7 +36,7 @@ fun fibonacci() {
 
 var fibo = fibonacci();
 for (var j = 0; j < 10; j += 1)
-	print fibo();
+	println(fibo());
 ```
 ## Simple class representing a rectangle:
 ```
@@ -181,7 +181,7 @@ class Person {
         this.name = name;
     }
     Greet() {
-        print "Hi, my name is " + this.name + ".";
+        print("Hi, my name is " + this.name + ".\n");
     }
 }
 
@@ -193,7 +193,7 @@ class Student : Person {
     }
     Greet() {
         super.Greet();
-        print "I study " + this.courseOfStudy + " at the " + this.university + "."; 
+        print("I study " + this.courseOfStudy + " at the " + this.university + ".\n"); 
     }
 }
 
