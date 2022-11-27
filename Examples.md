@@ -90,9 +90,9 @@ class SingleLinkedList {
 	remove(value) {
 		var current = this.head;
 		var prevoius = null;
-		while(current != null) {	
+		while(current) {	
 			if(current.value == value) {
-				if(prevoius != null)
+				if(prevoius)
 					prevoius.nextNode = current.nextNode;
 				else
 					this.head = current.nextNode;
