@@ -15,12 +15,12 @@ Reads the next line of characters from the standard input stream<br/>
 var input = read_line();
 ```
 ###  print<br/>
-Prints the value at the standard output<br/>
+Prints the value to the standard output<br/>
 ```
 print(5);
 ```
 ###  println<br/>
-Prints the value at the standard output and adds a linebreak<br/>
+Prints the value to the standard output and adds a linebreak<br/>
 ```
 println("Hi!");
 ```
