@@ -9,7 +9,8 @@ Function definitions in cellox use the fun keyword and can return different type
 ```
 fun foo(number)
 {
-    if(a >= 0) return false;
+    if(a >= 0) 
+        return false;
     return number ** 0.5; // Returns the square root of the number
 }
 ```
@@ -23,14 +24,15 @@ fun fibonacci()
 	var b = 1;
 	fun number()
 	{
-		temp = x;
-		x = b;
-		b = temp + x;
-		return temp;
+	     temp = x;
+	     x = b;
+	     b = temp + x;
+	     return temp;
 	}
 	return number;
 }
 
 var fibo = fibonacci();
-for (var j = 0; j < 10; j += 1) print(fibo());
+for (var j = 0; j < 10; j += 1) 
+    print(fibo());
 ```
