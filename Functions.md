@@ -10,7 +10,7 @@ Function definitions in cellox use the fun keyword and can return different type
 fun foo(number)
 {
     if(a >= 0) return false;
-    return number ** 0.5; // Returns the square root the number
+    return number ** 0.5; // Returns the square root of the number
 }
 ```
 
