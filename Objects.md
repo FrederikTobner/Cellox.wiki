@@ -15,5 +15,5 @@ fun foo() {
     return 5;
 }
 var fooref = foo;
-print fooref();
+printf(fooref());
 ```
