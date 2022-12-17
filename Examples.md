@@ -1,11 +1,11 @@
 ## Hello World:
 ```
-println("Hello World");
+printf("Hello World\n");
 ```
 ## Greets the user
 ```
 var name = readLine();
-println("Hello " + name);
+printf("Hello {}\n", name);
 ```
 ## Function that reverts a string
 ```
@@ -17,7 +17,7 @@ fun revstr(src) {
 }
 
 var example = "xollec";
-print(revstr(example) + "\n");
+printf("{}\n", revstr(example));
 ```
 ## Print the first 10 Fibonacci Numbers:
 ```
@@ -36,7 +36,7 @@ fun fibonacci() {
 
 var fibo = fibonacci();
 for (var j = 0; j < 10; j += 1)
-	println(fibo());
+	printf("{}\n", fibo());
 ```
 ## Simple class representing a rectangle:
 ```
@@ -82,7 +82,7 @@ class SingleLinkedList {
 	printList() {
 		var current = this.head;
 		while(current) {	
-			println(current.value);		
+			printf("{}\n", current.value);		
 			current = current.nextNode;
 		}
 	}
@@ -159,7 +159,7 @@ class BinarySearchTree {
     printFromNode(node) {
         if(node) {
             this.printFromNode(node.left);
-            println(node.value);
+            printf("{}\n", node.value);
             this.printFromNode(node.right);
         }
     }
@@ -194,7 +194,7 @@ class Student : Person {
     }
     Greet() {
         super.Greet();
-        print("I study " + this.courseOfStudy + " at the " + this.university + ".\n"); 
+        printf("I study {} at the {}.\n", this.courseOfStudy, this.university); 
     }
 }
 
