@@ -42,12 +42,6 @@
 <td>raises the first with the second numberand stores the result in the first number</td>
 </tr>
 
-<tr>
-<td>..=</td>
-<td>Used in a get expression to create a slice from an already existing array or string</td>
-</tr>
-
-
 </table>
 
 # Binary operators
@@ -92,6 +86,12 @@
 <td>[ ]</td>
 <td>Index operator, gets the character at the specified position in a string</td>
 </tr>
+
+<tr>
+<td>..</td>
+<td>Used within an index operator, to create a slice from an already existing array or string</td>
+</tr>
+
 
 </table>
 
