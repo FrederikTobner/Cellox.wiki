@@ -84,7 +84,7 @@
 
 <tr>
 <td>[ ]</td>
-<td>Index operator, gets the character at the specified position in a string</td>
+<td>Index operator, gets the character at the specified position in an array or string</td>
 </tr>
 
 <tr>
