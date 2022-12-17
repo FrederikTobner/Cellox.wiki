@@ -1,4 +1,5 @@
 Welcome to the Cellox wiki!
+If you are trying to learn more about the cellox language, you have come to the right place.
 
 ## Options
 <table>
