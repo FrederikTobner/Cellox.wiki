@@ -14,15 +14,14 @@ Reads the next line of characters from the standard input stream<br/>
 ```
 var input = read_line();
 ```
-###  print<br/>
+###  printf<br/>
 Prints the value to the standard output<br/>
 ```
-print(5);
+printf(5);
 ```
-###  println<br/>
-Prints the value to the standard output and adds a linebreak<br/>
+Can also be used with placeholders
 ```
-println("Hi!");
+printf("The first:{} The second:{}\n", 5, 10);
 ```
 ### write_to_file
 Writes the content of the second argument to the file located at the path specified with the first argument
