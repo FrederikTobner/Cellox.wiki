@@ -182,7 +182,7 @@ class Person {
         this.name = name;
     }
     Greet() {
-        print("Hi, my name is " + this.name + ".\n");
+        printf("Hi, my name is {}\n", this.name);
     }
 }
 
