@@ -1,4 +1,4 @@
-# I/O
+## I/O
 ### append_to_file
 Appends the content of the second argument to the file located at the path specified with the first argument
 ```
@@ -28,7 +28,7 @@ Writes the content of the second argument to the file located at the path specif
 ```
 write_to_file("D:/docs/test.txt", "Hello File!");
 ```
-# Miscellaneous
+## Miscellaneous
 ###  exit <br/>
 Terminates the process immidiatly and returns the specified exit code<br/>
 ```
@@ -49,7 +49,7 @@ Envokes a system call
 ```
 system("pwd");
 ```
-# System Info
+## System Info
 ###  on_linux<br/>
 Returns true if the interpreter is executed under linux<br/>
 ```
@@ -65,13 +65,13 @@ Returns true if the interpreter is executed under windows<br/>
 ```
 if(on_windows()) // doing something
 ```
-# Time
+## Time
 ###  clock <br/>
 Returns the amount of seconds that have passed since the program execution has started<br/>
 ```
 var expiredTime = clock();
 ```
-# Threads
+## Threads
 ### wait
 Suspends the current thread for the specified number of seconds<br/>
 ```
