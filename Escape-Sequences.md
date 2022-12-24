@@ -1,4 +1,4 @@
-Lox features the following escape sequences: <br/>
+Cellox features the following escape sequences: <br/>
 |Escape sequence|Description                                                                   |
 |---------------|------------------------------------------------------------------------------|
 |\a             |alarm bell                                                                    |
