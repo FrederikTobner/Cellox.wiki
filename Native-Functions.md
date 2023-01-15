@@ -77,3 +77,14 @@ Suspends the current thread for the specified number of seconds<br/>
 ```
 wait(5);
 ```
+## Type conversions
+### asci_to_num
+Converts a single character string to a numerical value
+```
+asci_to_num("F"); // 70
+```
+### num_to_asci
+Converts a numerical value to a asci character
+```
+num_to_asci(70); // "F"
+```
