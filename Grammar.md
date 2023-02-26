@@ -37,7 +37,7 @@ block          → "{" declaration* "}" ;
 
 expression     → assignment ;
 
-assignment     → ( call "." )? IDENTIFIER "=" assignment
+assignment     → ( call "." )? IDENTIFIER ("=" | "+=" | "-=" | "*=" | "/=" | "**=") assignment
                | logic_or ;
 
 logic_or       → logic_and ( "or" logic_and )* ;
@@ -50,7 +50,7 @@ comparison     → term ( ( ">" | ">=" | "<" | "<=" ) term )* ;
 
 term           → factor ( ( "-" | "+" ) factor )* ;
 
-factor         → unary ( ( "/" | "*" ) unary )* ;
+factor         → unary ( ( "/" | "*" | "**" ) unary )* ;
 
 unary          → ( "!" | "-" ) unary | call ;
 
