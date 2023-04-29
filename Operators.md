@@ -25,7 +25,7 @@
 | Operator | Description |
 | --- | --- |
 | and  <br>&& | returns true if both values are truthy |
-| or  <br>\| | returns true if at least one of the values is truthy |
+| or  <br>\|| | returns true if at least one of the values is truthy |
 
 # Unary operators
 
