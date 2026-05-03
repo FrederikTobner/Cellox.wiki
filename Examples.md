@@ -1,4 +1,4 @@
-## Hello World:
+## Hello World
 ```
 printf("Hello World\n");
 ```
@@ -19,7 +19,7 @@ fun revstr(src) {
 var example = "xollec";
 printf("{}\n", revstr(example));
 ```
-## Print the first 10 Fibonacci Numbers:
+## Print the first 10 Fibonacci Numbers
 ```
 fun fibonacci() {
 	var x = 0;
@@ -38,7 +38,7 @@ var fibo = fibonacci();
 for (var j = 0; j < 10; j += 1)
 	printf("{}\n", fibo());
 ```
-## Simple class representing a rectangle:
+## Simple class representing a rectangle
 ```
 class Rectangle {
 	init(x, y) {
