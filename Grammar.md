@@ -18,8 +18,6 @@ forStmt -> "for" "(" ( varDecl | exprStmt | ";" ) expression? ";" expression? ")
 
 ifStmt -> "if" "(" expression ")" statement ( "else" statement )? ;
 
-printStmt -> "print" expression ";" ;
-
 returnStmt -> "return" expression? ";" ;
 
 whileStmt -> "while" "(" expression ")" statement ;
