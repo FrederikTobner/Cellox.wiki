@@ -7,6 +7,7 @@ If you are trying to learn more about the cellox language, you have come to the 
 |-c, --compile             |Converts the specified file to bytecode and stores the result as a seperate file  |
 |-h, --help                |Display the help and exit                                                         |
 |-v, --version             |Shows the version of the installed interpreter and exit                           |
+|-O, --optimize            |Defines the optimization level [0, 3]                                             |
 
 ## Exit codes
 |Code|Description                 |
