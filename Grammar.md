@@ -1,3 +1,4 @@
+```ebnf
 program -> declaration* EOF ;
 
 declaration -> importDecl | exportDecl | classDecl | errorDecl | funDecl | varDecl | statement ;
@@ -79,3 +80,4 @@ IDENTIFIER -> ALPHA ( ALPHA | DIGIT )* ;
 ALPHA -> "a" ... "z" | "A" ... "Z" | "_" ;
 
 DIGIT -> "0" ... "9" ;
+```
